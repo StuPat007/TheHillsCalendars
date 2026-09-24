@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El Capitan Parent Calendar</title>
+</head>
+<body>
+  <main>
+    <h1>El Capitan Parent Calendar (2026-27)</h1>
+    <p>This is an unofficial parent-maintained convenience calendar. School communications remain the authoritative source for all dates and changes.</p>
+    <p><a id="calendar-link" href="el-capitan.ics">Subscribe to the El Capitan calendar</a></p>
+    <p><a href="el-capitan.ics">Direct calendar URL (for Google Calendar)</a></p>
+    <h2>Subscribe</h2>
+    <p>Open the subscription link above in Apple Calendar or Outlook and choose to subscribe. For Google Calendar, copy the direct calendar URL, then use “From URL” in Google Calendar’s “Other calendars” menu.</p>
+    <p>Calendar services choose how often they refresh subscriptions, so a school announcement may appear before a change reaches your calendar.</p>
+  </main>
+  <script>
+    const link = document.querySelector('#calendar-link');
+    const url = new URL(link.getAttribute('href'), window.location.href);
+    link.href = url.href.replace(/^https:/, 'webcal:');
+  </script>
+</body>
+</html>

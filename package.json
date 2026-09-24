@@ -1,0 +1,9 @@
+{
+  "name": "the-hills-calendars",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "publish:calendar": "node scripts/publish-calendar.mjs"
+  }
+}
